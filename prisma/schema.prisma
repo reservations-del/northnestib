@@ -1,0 +1,189 @@
+generator client {
+  provider = "prisma-client-js"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// Mirrors the legacy "experiences" table from the old Supabase-based tool
+// (see /experience-database-architecture.md at the project root), with two
+// additions: coverImageUrl / coverImagePublicId, since the old tool had no
+// image support at all.
+model Experience {
+  id                 String   @id @default(uuid())
+  name               String
+  slug               String   @unique // public URL: /journeys/{slug}
+  state              String
+  district           String?
+  description        String   @default("")
+
+  experienceType     String[] @map("experience_type")
+  duration           String
+  difficulty         String
+  ageGroup           String[] @map("age_group")
+  idealSeason        String[] @map("ideal_season")
+  challenges         String[]
+  challengesNote     String   @default("") @map("challenges_note")
+  transportOption    String[] @map("transport_option")
+  stayOption         String[] @map("stay_option")
+  foodOption         String[] @map("food_option")
+  idealFor           String[] @map("ideal_for")
+
+  salesPointers      String   @default("") @map("sales_pointers")
+  operationPointers  String   @default("") @map("operation_pointers")
+  nearbyExperiences  String   @default("") @map("nearby_experiences")
+  notes              String   @default("")
+  tags               String[]
+
+  // Stored as a JSON array of { name, phone, note } objects, matching the
+  // shape the legacy tool used (jsonb[] there; a single jsonb array here —
+  // functionally identical, simpler to work with through Prisma).
+  hotelContacts      Json     @default("[]") @map("hotel_contacts")
+  homestayContacts   Json     @default("[]") @map("homestay_contacts")
+  cabContacts        Json     @default("[]") @map("cab_contacts")
+
+  coverImageUrl      String?  @map("cover_image_url")
+  coverImagePublicId String?  @map("cover_image_public_id")
+  coverImageAlt      String   @default("") @map("cover_image_alt")
+
+  createdAt          DateTime @default(now()) @map("created_at")
+  updatedAt          DateTime @updatedAt @map("updated_at")
+
+  @@map("experiences")
+}
+
+// Multi-day itineraries ("Journeys"), built day by day in the dashboard.
+// Separate from `experiences`, which are day-scale activities (listed on the
+// public site as Short Escapes).
+model Journey {
+  id                 String       @id @default(uuid())
+  slug               String       @unique
+  title              String
+  states             String[]
+  route              String       @default("") // e.g. "Guwahati – Shergaon – Dirang"
+  days               Int          // total days; nights are stored separately
+  nights             Int
+  season             String       @default("") // e.g. "Autumn / Winter 2026-27"
+  startPoint         String       @default("") @map("start_point")
+  endPoint           String       @default("") @map("end_point")
+  summary            String       @default("")
+  overview           String       @default("") // short public overview, max 2500 chars
+  difficulty         String       @default("")
+  priceLabel         String       @default("") @map("price_label")
+  tags               String[]
+  notes              String       @default("") // internal only, never public
+  published          Boolean      @default(false)
+  featured           Boolean      @default(false) // shown on the public homepage
+  sortOrder          Int          @default(0) @map("sort_order") // display order, ascending
+
+  // Safety & permits, shown on the public journey page.
+  maxAltitude        String       @default("") @map("max_altitude") // e.g. "13,700 ft (Sela Pass)"
+  roadConditions     String       @default("") @map("road_conditions")
+  activityHours      String       @default("") @map("activity_hours") // walking / trekking hours
+  fitnessLevel       String       @default("") @map("fitness_level") // one of FITNESS_LEVELS, or ""
+  notSuitableFor     String[]     @map("not_suitable_for")
+  permitsIndian      String       @default("") @map("permits_indian")
+  permitsForeign     String       @default("") @map("permits_foreign")
+
+  // Search & sharing. Blank falls back to the title / summary on the site.
+  seoTitle           String       @default("") @map("seo_title")
+  seoDescription     String       @default("") @map("seo_description")
+
+  coverImageUrl      String?      @map("cover_image_url")
+  coverImagePublicId String?      @map("cover_image_public_id")
+  coverImageAlt      String       @default("") @map("cover_image_alt")
+  // Photo gallery: [{ url, publicId, alt }], in display order.
+  // Validated in src/lib/gallery.ts; read with readGallery().
+  gallery            Json         @default("[]")
+
+  itinerary          JourneyDay[]
+
+  createdAt          DateTime     @default(now()) @map("created_at")
+  updatedAt          DateTime     @updatedAt @map("updated_at")
+
+  @@map("journeys")
+}
+
+model JourneyDay {
+  id            String   @id @default(uuid())
+  journeyId     String   @map("journey_id")
+  journey       Journey  @relation(fields: [journeyId], references: [id], onDelete: Cascade)
+  dayNumber     Int      @map("day_number")
+  title         String   // e.g. "Guwahati → Shergaon"
+  drive         String   @default("") // driving distance / time
+  // Route legs within the day: [{ from, to, mode, distance, duration, note }].
+  // Validated in src/lib/journey-payload.ts; read with readLegs().
+  legs          Json     @default("[]")
+  experiences   String[]
+  inclusions    String[]
+  exclusions    String[]
+  imageUrl      String?  @map("image_url")
+  imagePublicId String?  @map("image_public_id")
+  imageAlt      String   @default("") @map("image_alt")
+
+  @@unique([journeyId, dayNumber])
+  @@map("journey_days")
+}
+
+// Journal articles for the public site's /journal. Written in the dashboard's
+// Journal section; the public site reads published rows only (see
+// journal-architecture.md). `body` is Markdown.
+model JournalPost {
+  id                 String    @id @default(uuid())
+  slug               String    @unique
+  title              String
+  category           String    // filter token, one of JOURNAL_CATEGORIES (src/lib/journal-options.ts)
+  label              String    @default("") // display category override, e.g. "Destinations · Guide"
+  excerpt            String    @default("")
+  body               String    @default("") // Markdown
+  author             String    @default("Northnest")
+  readMinutes        Int       @default(0) @map("read_minutes")
+  publishedAt        DateTime? @map("published_at") // the byline date
+  published          Boolean   @default(false)
+  featured           Boolean   @default(false) // at most one row is featured
+  tags               String[]
+  notes              String    @default("") // internal only, never public
+
+  coverImageUrl      String?   @map("cover_image_url")
+  coverImagePublicId String?   @map("cover_image_public_id")
+  coverImageAlt      String    @default("") @map("cover_image_alt")
+
+  createdAt          DateTime  @default(now()) @map("created_at")
+  updatedAt          DateTime  @updatedAt @map("updated_at")
+
+  @@index([published, publishedAt])
+  @@map("journal_posts")
+}
+
+// Short Escapes: very short single activities pinned to an exact spot
+// (bungee jumping, a boat hour). The column set is the contract in the public
+// site's ARCHITECTURE.md §0.1, which reads published rows directly; the
+// extra columns here (public ids, alt text, gallery) are admin-side detail.
+model ShortEscape {
+  id                 String   @id @default(uuid())
+  name               String
+  state              String
+  district           String?
+  locationName       String?  @map("location_name") // label for the pin
+  latitude           Float?
+  longitude          Float?
+  activities         String[]
+  description        String   @default("")
+  durationLabel      String?  @map("duration_label") // e.g. "1-2 hours"
+  priceLabel         String?  @map("price_label") // e.g. "₹2,500"
+  coverImageUrl      String?  @map("cover_image_url")
+  coverImagePublicId String?  @map("cover_image_public_id")
+  coverImageAlt      String   @default("") @map("cover_image_alt")
+  // Gallery with alt text: [{ url, publicId, alt }]. `images` is the plain
+  // URL list the site contract reads, rewritten from `gallery` on every save.
+  gallery            Json     @default("[]")
+  images             String[]
+  published          Boolean  @default(true)
+
+  createdAt          DateTime @default(now()) @map("created_at")
+  updatedAt          DateTime @updatedAt @map("updated_at")
+
+  @@map("short_escapes")
+}

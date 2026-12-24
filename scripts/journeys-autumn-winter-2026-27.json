@@ -1,0 +1,1230 @@
+[
+  {
+    "slug": "arunachal-itinerary",
+    "title": "Arunachal Itinerary",
+    "states": [
+      "Arunachal Pradesh",
+      "Assam"
+    ],
+    "route": "Guwahati – Shergaon – Dirang – Tawang – Guwahati",
+    "nights": 8,
+    "season": "Autumn / Winter 2026-27",
+    "startPoint": "Guwahati",
+    "endPoint": "Guwahati Airport",
+    "notes": "From the source sheet: the original table skipped from Day 4 to Day 6 (no Day 5 was listed); days were renumbered 1-9. The Tawang-arrival day (Day 5 here) lists Breakfast/Lunch/Dinner under both Inclusions and Exclusions. Confirm with ops what that day actually includes.",
+    "itinerary": [
+      {
+        "title": "Guwahati → Shergaon",
+        "drive": "263 kms (approx. 5-6 hours)",
+        "legs": [
+          {
+            "from": "Guwahati",
+            "to": "Shergaon",
+            "mode": "drive",
+            "distance": "263 kms",
+            "duration": "approx. 5-6 hours",
+            "note": ""
+          }
+        ],
+        "experiences": [
+          "Drive to Shergaon",
+          "Check in to the hotel",
+          "Spend the evening at leisure"
+        ],
+        "inclusions": [
+          "Hotel / Homestay",
+          "Transport (Innova / Swift Dzire / Ertiga / Tempo Traveller) with all parking, tolls, fuel and driver's expenses on all days",
+          "Certified driver on all days",
+          "Dinner"
+        ],
+        "exclusions": [
+          "Breakfast",
+          "Lunch",
+          "Inner Line Permits"
+        ]
+      },
+      {
+        "title": "Shergaon (via Mandala Top) → Dirang",
+        "drive": "Approx. 3.5 hours",
+        "legs": [
+          {
+            "from": "Shergaon",
+            "to": "Mandala Top",
+            "mode": "drive",
+            "distance": "",
+            "duration": "",
+            "note": ""
+          },
+          {
+            "from": "Mandala Top",
+            "to": "Dirang",
+            "mode": "drive",
+            "distance": "",
+            "duration": "",
+            "note": ""
+          }
+        ],
+        "experiences": [
+          "Drive to Mandala Top",
+          "Walk in the lush meadows",
+          "Visit Mandala Top, home to 108 manes signifying world peace",
+          "Drive to Dirang for the night",
+          "Spend the night at leisure"
+        ],
+        "inclusions": [
+          "Stay",
+          "Breakfast",
+          "Transport",
+          "Local guide",
+          "Local lunch"
+        ],
+        "exclusions": [
+          "Dinner"
+        ]
+      },
+      {
+        "title": "Dirang → Sangti Valley & Dirang Village (return to Dirang)",
+        "drive": "Approx. 1-2 hours",
+        "legs": [
+          {
+            "from": "Dirang",
+            "to": "Sangti Valley & Dirang Village",
+            "mode": "drive",
+            "distance": "",
+            "duration": "",
+            "note": ""
+          },
+          {
+            "from": "Sangti Valley & Dirang Village",
+            "to": "Dirang",
+            "mode": "drive",
+            "distance": "",
+            "duration": "",
+            "note": ""
+          }
+        ],
+        "experiences": [
+          "Drive to Sangti Valley after breakfast",
+          "Riverside trek along the Sangti river",
+          "Drive up to Dirang village",
+          "Visit a seasonal fruit farm and see the blooming flowers",
+          "Panoramic views of Dirang and Sangti valley from a viewpoint",
+          "Farm lunch with a local host, made from local farm produce and organic ingredients",
+          "Sunset from the viewpoint",
+          "Drive back to the stay in Dirang and spend the evening at leisure"
+        ],
+        "inclusions": [
+          "Stay",
+          "Breakfast",
+          "Transport",
+          "Local guide",
+          "Local lunch"
+        ],
+        "exclusions": [
+          "Dinner"
+        ]
+      },
+      {
+        "title": "Dirang → Chug Valley (return to Dirang)",
+        "drive": "Approx. 1-2 hours",
+        "legs": [
+          {
+            "from": "Dirang",
+            "to": "Chug Valley",
+            "mode": "drive",
+            "distance": "",
+            "duration": "",
+            "note": ""
+          },
+          {
+            "from": "Chug Valley",
+            "to": "Dirang",
+            "mode": "drive",
+            "distance": "",
+            "duration": "",
+            "note": ""
+          }
+        ],
+        "experiences": [
+          "Drive to Chug Valley after breakfast",
+          "Visit a Monpa Traditional Living Museum",
+          "Participate in a paper-making / flag-printing workshop",
+          "Local folk musician demonstration",
+          "Traditional Monpa cuisine at Damu's Heritage restaurant",
+          "Short guided forest walk (optional)",
+          "Drive back to the hotel at Dirang and spend the evening at leisure"
+        ],
+        "inclusions": [
+          "Stay",
+          "Breakfast",
+          "Transport",
+          "Entry tickets to the museum",
+          "Local lunch",
+          "Local guide"
+        ],
+        "exclusions": [
+          "Dinner"
+        ]
+      },
+      {
+        "title": "Dirang → Tawang",
+        "drive": "Approx. 5 hours",
+        "legs": [
+          {
+            "from": "Dirang",
+            "to": "Tawang",
+            "mode": "drive",
+            "distance": "",
+            "duration": "Approx. 5 hours",
+            "note": "via Sela Pass (13,700 ft); Nuranang Waterfalls on the way"
+          }
+        ],
+        "experiences": [
+          "Drive to Tawang through Sela Pass (13,700 ft altitude)",
+          "Visit Nuranang Waterfalls on the way",
+          "Visit Jaswantgarh Memorial and Jung Falls on the way (optional)",
+          "Reach Tawang and retire for the night"
+        ],
+        "inclusions": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "exclusions": [
+          "Lunch",
+          "Dinner"
+        ]
+      },
+      {
+        "title": "Tawang → Bum La Pass (day trip, return to Tawang)",
+        "drive": "Approx. 5 hours",
+        "legs": [
+          {
+            "from": "Tawang",
+            "to": "Bum La Pass",
+            "mode": "drive",
+            "distance": "",
+            "duration": "",
+            "note": ""
+          },
+          {
+            "from": "Bum La Pass",
+            "to": "Tawang",
+            "mode": "drive",
+            "distance": "",
+            "duration": "",
+            "note": ""
+          }
+        ],
+        "experiences": [
+          "Drive to Bum La Pass, a high-altitude mountain pass at 15,000 ft on the Indo-China border",
+          "Views of the Tibetan plateau and high-altitude lakes",
+          "Visit Sangetsar (Madhuri) Lake on the way",
+          "Drive back to Tawang and spend the evening at leisure"
+        ],
+        "inclusions": [
+          "Stay",
+          "Breakfast",
+          "Transport"
+        ],
+        "exclusions": [
+          "Lunch",
+          "Dinner"
+        ]
+      },
+      {
+        "title": "Tawang → Dirang",
+        "drive": "Approx. 4.5 hours",
+        "legs": [
+          {
+            "from": "Tawang",
+            "to": "Dirang",
+            "mode": "drive",
+            "distance": "",
+            "duration": "Approx. 4.5 hours",
+            "note": ""
+          }
+        ],
+        "experiences": [
+          "Check out of the hotel after breakfast",
+          "Visit Tawang Monastery (optional)",
+          "Stop at Sela Pass en route",
+          "Drive to Dirang and check in to the hotel",
+          "Spend the evening at leisure"
+        ],
+        "inclusions": [
+          "Stay",
+          "Breakfast",
+          "Transport"
+        ],
+        "exclusions": [
+          "Lunch",
+          "Dinner"
+        ]
+      },
+      {
+        "title": "Dirang → Guwahati",
+        "drive": "350 kms (approx. 8 hours)",
+        "legs": [
+          {
+            "from": "Dirang",
+            "to": "Guwahati",
+            "mode": "drive",
+            "distance": "350 kms",
+            "duration": "approx. 8 hours",
+            "note": ""
+          }
+        ],
+        "experiences": [
+          "Drive to Guwahati",
+          "Enjoy the long, scenic drive back to the plains",
+          "Check in to the hotel and spend the evening at leisure"
+        ],
+        "inclusions": [
+          "Stay",
+          "Breakfast",
+          "Transport"
+        ],
+        "exclusions": [
+          "Lunch",
+          "Dinner"
+        ]
+      },
+      {
+        "title": "Guwahati → Guwahati Airport",
+        "drive": "Approx. 30-60 minutes",
+        "legs": [
+          {
+            "from": "Guwahati",
+            "to": "Guwahati Airport",
+            "mode": "drive",
+            "distance": "",
+            "duration": "Approx. 30-60 minutes",
+            "note": ""
+          }
+        ],
+        "experiences": [
+          "Check out of the hotel after breakfast",
+          "Drive to Guwahati airport",
+          "Departure"
+        ],
+        "inclusions": [
+          "Breakfast",
+          "Transport"
+        ],
+        "exclusions": [
+          "Lunch",
+          "Dinner"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "assam-itinerary",
+    "title": "Assam Itinerary",
+    "states": [
+      "Assam"
+    ],
+    "route": "Guwahati – Pobitora – Nameri – Kaziranga – Majuli – Sivasagar",
+    "nights": 9,
+    "season": "Autumn / Winter 2026-27",
+    "startPoint": "Guwahati",
+    "endPoint": "Jorhat / Dibrugarh Airport",
+    "notes": "From the source sheet: Day 2 (Pobitora) lists Dinner under both Inclusions and Exclusions. Confirm with ops.",
+    "itinerary": [
+      {
+        "title": "Guwahati → Sualkuchi (return to Guwahati)",
+        "drive": "Approx. 2 hours round trip",
+        "legs": [
+          {
+            "from": "Guwahati",
+            "to": "Sualkuchi",
+            "mode": "drive",
+            "distance": "",
+            "duration": "",
+            "note": ""
+          },
+          {
+            "from": "Sualkuchi",
+            "to": "Guwahati",
+            "mode": "drive",
+            "distance": "",
+            "duration": "",
+            "note": ""
+          }
+        ],
+        "experiences": [
+          "Drive to Sualkuchi",
+          "Visit silk farms and learn about sericulture",
+          "Visit private looms and witness the rich textile and weaving culture",
+          "Drive back to the hotel in Guwahati",
+          "Spend the evening at leisure"
+        ],
+        "inclusions": [
+          "Transfers",
+          "Stay",
+          "Driver's expenses, tolls and parking tickets",
+          "Local guide"
+        ],
+        "exclusions": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ]
+      },
+      {
+        "title": "Guwahati → Pobitora",
+        "drive": "Approx. 1.5 hours",
+        "legs": [
+          {
+            "from": "Guwahati",
+            "to": "Pobitora",
+            "mode": "drive",
+            "distance": "",
+            "duration": "Approx. 1.5 hours",
+            "note": ""
+          }
+        ],
+        "experiences": [
+          "Visit Kamakhya Temple",
+          "Visit the Commonwealth War Memorial",
+          "Drive to Mayong",
+          "Visit the mystic village and museum",
+          "Drive to Pobitora National Park and check in to the hotel",
+          "Evening at leisure"
+        ],
+        "inclusions": [
+          "Transfers",
+          "Stay",
+          "Breakfast",
+          "Entries into premises",
+          "Local guide",
+          "Dinner"
+        ],
+        "exclusions": [
+          "Lunch",
+          "Dinner"
+        ]
+      },
+      {
+        "title": "Pobitora → Nameri",
+        "drive": "Approx. 4.5 hours",
+        "legs": [
+          {
+            "from": "Pobitora",
+            "to": "Nameri",
+            "mode": "drive",
+            "distance": "",
+            "duration": "Approx. 4.5 hours",
+            "note": ""
+          }
+        ],
+        "experiences": [
+          "Morning jeep safari at Pobitora National Park",
+          "Check out of the hotel",
+          "Drive to Nameri and check in",
+          "Evening at leisure"
+        ],
+        "inclusions": [
+          "Breakfast",
+          "Transfers",
+          "Stay",
+          "Safari",
+          "Naturalist"
+        ],
+        "exclusions": [
+          "Lunch",
+          "Dinner"
+        ]
+      },
+      {
+        "title": "Nameri → Tezpur",
+        "drive": "Approx. 1 hour",
+        "legs": [
+          {
+            "from": "Nameri",
+            "to": "Tezpur",
+            "mode": "drive",
+            "distance": "",
+            "duration": "Approx. 1 hour",
+            "note": ""
+          }
+        ],
+        "experiences": [
+          "Trekking in Nameri National Park",
+          "Rafting in Nameri National Park (17 km stretch)",
+          "Outdoor lunch on the riverbank",
+          "Village walk at Nameri",
+          "Drive to Tezpur for the night"
+        ],
+        "inclusions": [
+          "Stay",
+          "Transfers",
+          "Breakfast",
+          "River rafting",
+          "Forest entry",
+          "Naturalist",
+          "Lunch"
+        ],
+        "exclusions": [
+          "Dinner"
+        ]
+      },
+      {
+        "title": "Tezpur → Kaziranga",
+        "drive": "Approx. 2 hours",
+        "legs": [
+          {
+            "from": "Tezpur",
+            "to": "Kaziranga",
+            "mode": "drive",
+            "distance": "",
+            "duration": "Approx. 2 hours",
+            "note": ""
+          }
+        ],
+        "experiences": [
+          "Visit the 4th-century (Gupta period) stone gate of Da Parbatia",
+          "Visit the 8th-century Shiva Temple",
+          "Visit Cole Park to see archaeological remains and learn the legend of Usha-Anirudha",
+          "Dolphin boat safari (3 pm)",
+          "Drive to Kaziranga (approx. 2 hours) and check in to the hotel",
+          "Evening at leisure"
+        ],
+        "inclusions": [
+          "Stay",
+          "Transfers",
+          "Breakfast",
+          "All entries",
+          "Boat safari",
+          "Guide"
+        ],
+        "exclusions": [
+          "Lunch",
+          "Dinner"
+        ]
+      },
+      {
+        "title": "Kaziranga → Kaziranga",
+        "drive": "",
+        "legs": [],
+        "experiences": [
+          "Morning jeep safari, Kohora range (7:30 am)",
+          "Afternoon jeep safari, Burapahar range (1:30 pm)",
+          "Cultural show at Orchid Park (6:30 pm)"
+        ],
+        "inclusions": [
+          "Stay",
+          "Transfers",
+          "Breakfast",
+          "Jeep safari, forest entry",
+          "Entry for cultural show",
+          "Naturalist"
+        ],
+        "exclusions": [
+          "Lunch",
+          "Dinner"
+        ]
+      },
+      {
+        "title": "Kaziranga → Kaziranga",
+        "drive": "",
+        "legs": [],
+        "experiences": [
+          "Morning jeep safari, Agaratoli range (7:30 am)",
+          "Afternoon jeep safari, Bagori range (1:30 pm)",
+          "Evening at leisure"
+        ],
+        "inclusions": [
+          "Stay",
+          "Transfers",
+          "Breakfast",
+          "Jeep safari, forest entry",
+          "Naturalist"
+        ],
+        "exclusions": [
+          "Lunch",
+          "Dinner"
+        ]
+      },
+      {
+        "title": "Kaziranga → Majuli",
+        "drive": "Approx. 3.5 hours (includes a 1-hour ferry ride)",
+        "legs": [
+          {
+            "from": "Kaziranga",
+            "to": "Nimati",
+            "mode": "drive",
+            "distance": "",
+            "duration": "",
+            "note": "5:30 am start, packed breakfast on the way"
+          },
+          {
+            "from": "Nimati",
+            "to": "Majuli",
+            "mode": "ferry",
+            "distance": "",
+            "duration": "Approx. 1 hour",
+            "note": "Morning ferry at 8 am"
+          }
+        ],
+        "experiences": [
+          "Drive to Nimati at 5:30 am",
+          "Packed breakfast on the way",
+          "Morning ferry to Majuli at 8 am",
+          "Visit two Satras (Vaishnavite monasteries)",
+          "Mising village visit and lunch",
+          "Check in to the hotel and spend the evening at leisure"
+        ],
+        "inclusions": [
+          "Stay",
+          "Transfers",
+          "Breakfast",
+          "Lunch",
+          "Guide"
+        ],
+        "exclusions": [
+          "Dinner"
+        ]
+      },
+      {
+        "title": "Majuli → Sivasagar",
+        "drive": "Approx. 3 hours",
+        "legs": [
+          {
+            "from": "Majuli",
+            "to": "Nimati",
+            "mode": "ferry",
+            "distance": "",
+            "duration": "",
+            "note": "Morning ferry"
+          },
+          {
+            "from": "Nimati",
+            "to": "Sivasagar",
+            "mode": "drive",
+            "distance": "",
+            "duration": "",
+            "note": "Leaves 12:45 pm after lunch at Puroni Bheti"
+          }
+        ],
+        "experiences": [
+          "Morning ferry to Nimati",
+          "Bihu dance welcome at 10:30 am",
+          "Tea-tasting session at Puroni Bheti at 11 am",
+          "Traditional Assamese lunch at Puroni Bheti at 12 pm",
+          "Drive to Sivasagar at 12:45 pm",
+          "Visit Siva Dol, Talatal Ghar and Rang Ghar",
+          "Check in to the hotel and spend the evening at leisure"
+        ],
+        "inclusions": [
+          "Stay",
+          "Transfers",
+          "Breakfast",
+          "All entries",
+          "Lunch"
+        ],
+        "exclusions": [
+          "Dinner"
+        ]
+      },
+      {
+        "title": "Sivasagar → Jorhat / Dibrugarh Airport",
+        "drive": "Approx. 2 hours",
+        "legs": [
+          {
+            "from": "Sivasagar",
+            "to": "Jorhat / Dibrugarh Airport",
+            "mode": "drive",
+            "distance": "",
+            "duration": "Approx. 2 hours",
+            "note": ""
+          }
+        ],
+        "experiences": [
+          "Check out of the hotel",
+          "Drive to Jorhat / Dibrugarh airport",
+          "Departure"
+        ],
+        "inclusions": [
+          "Transfers",
+          "Breakfast"
+        ],
+        "exclusions": [
+          "Lunch"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "meghalaya-assam-itinerary",
+    "title": "Meghalaya – Assam Itinerary",
+    "states": [
+      "Meghalaya",
+      "Assam"
+    ],
+    "route": "Guwahati – Shillong – Sohra – Nohwet – Kaziranga – Guwahati",
+    "nights": 8,
+    "season": "Autumn / Winter 2026-27",
+    "startPoint": "Guwahati Airport",
+    "endPoint": "Guwahati Airport",
+    "notes": "From the source sheet: the original table had two rows labelled Day 8 (a Kaziranga safari day and the departure day), and a Kaziranga safari day was labelled with an end point of Guwahati. Days were renumbered 1-9, and Days 7 and 8 are both 'Day in Kaziranga'. Verify against the original booking sheet.",
+    "itinerary": [
+      {
+        "title": "Guwahati → Shillong",
+        "drive": "Approx. 3 hours",
+        "legs": [
+          {
+            "from": "Guwahati",
+            "to": "Shillong",
+            "mode": "drive",
+            "distance": "",
+            "duration": "Approx. 3 hours",
+            "note": ""
+          }
+        ],
+        "experiences": [
+          "Arrive at Guwahati airport",
+          "Drive from Guwahati into the cooler, greener hills of Meghalaya, heading to Shillong for the night",
+          "Pit stop at Nongpoh for lunch and local food, if desired",
+          "First cup of Lal Cha (red tea) by Umiam Lake, and a taste of Meghalaya's pineapples",
+          "Drive to the stay for the night; evening at leisure"
+        ],
+        "inclusions": [
+          "Stay",
+          "Transport with all parking, tolls, fuel and driver's expenses on all days",
+          "Certified driver throughout"
+        ],
+        "exclusions": [
+          "Breakfast",
+          "Lunch",
+          "Dinner",
+          "Entry fees to sightseeing locations"
+        ]
+      },
+      {
+        "title": "Shillong → Sohra (Cherrapunjee)",
+        "drive": "Approx. 3 hours",
+        "legs": [
+          {
+            "from": "Shillong",
+            "to": "David Scott Trail",
+            "mode": "drive",
+            "distance": "",
+            "duration": "Approx. 3 hours",
+            "note": ""
+          },
+          {
+            "from": "David Scott Trail",
+            "to": "Sohra (Cherrapunjee)",
+            "mode": "trek",
+            "distance": "",
+            "duration": "Approx. 4-6 hours",
+            "note": "Historic British-era horse trail along the river"
+          }
+        ],
+        "experiences": [
+          "Trek the David Scott Trail, a historic horse trail carved out during the British era, originally connecting Sohra to Bangladesh",
+          "Walk alongside a river that runs the length of the trail through forest scenery (approx. 4-6 hours to complete)",
+          "Continue on to Cherrapunjee (Sohra), a short drive away"
+        ],
+        "inclusions": [
+          "Breakfast",
+          "Lunch",
+          "Stay",
+          "Local guide"
+        ],
+        "exclusions": [
+          "Dinner"
+        ]
+      },
+      {
+        "title": "Sohra → Sohra",
+        "drive": "Approx. 1-2 hours",
+        "legs": [],
+        "experiences": [
+          "Leisurely day covering Wei Sawdong Falls (30-minute hike)",
+          "Arwah Caves / Mawsmai Caves",
+          "Lyngskiar / Prut Falls",
+          "Optional 3-hour trek to the base of Nohkalikai Falls, or a sunset visit to the falls",
+          "Optional visit to Sohra market for a local meal; evening at leisure"
+        ],
+        "inclusions": [
+          "Breakfast",
+          "Stay",
+          "Local guide"
+        ],
+        "exclusions": [
+          "Lunch",
+          "Dinner"
+        ]
+      },
+      {
+        "title": "Sohra → Nohwet",
+        "drive": "Approx. 3 hours",
+        "legs": [
+          {
+            "from": "Sohra",
+            "to": "Nohwet",
+            "mode": "drive",
+            "distance": "",
+            "duration": "Approx. 3 hours",
+            "note": ""
+          }
+        ],
+        "experiences": [
+          "Early start for a hike towards Mawkyrnot",
+          "Pass through the most densely populated area of living root bridges in Meghalaya (approx. 3-hour, easy-grade hike)",
+          "Local guides — themselves involved in preserving the root bridges — narrate their history",
+          "Drive to Nohwet for the night"
+        ],
+        "inclusions": [
+          "Breakfast",
+          "Lunch",
+          "Stay",
+          "Local guide"
+        ],
+        "exclusions": [
+          "Dinner"
+        ]
+      },
+      {
+        "title": "Nohwet → Shillong",
+        "drive": "Approx. 4.5 hours",
+        "legs": [
+          {
+            "from": "Nohwet",
+            "to": "Shillong",
+            "mode": "drive",
+            "distance": "",
+            "duration": "Approx. 4.5 hours",
+            "note": ""
+          }
+        ],
+        "experiences": [
+          "Head to Shnongpdeng on the Umngot River after breakfast",
+          "Water activities: cliff jumping (6, 12 or 20 ft), kayaking, snorkelling, and rappelling (rappelling at additional cost)",
+          "Boating on the crystal-clear waters, followed by a riverside lunch",
+          "Drive to Shillong for the night; en route, visit Krangsuri Falls, time permitting"
+        ],
+        "inclusions": [
+          "Breakfast",
+          "Lunch",
+          "Stay",
+          "Local guide",
+          "Water activities at Shnongpdeng"
+        ],
+        "exclusions": [
+          "Dinner"
+        ]
+      },
+      {
+        "title": "Shillong → Kaziranga",
+        "drive": "Approx. 6 hours",
+        "legs": [
+          {
+            "from": "Shillong",
+            "to": "Kaziranga",
+            "mode": "drive",
+            "distance": "",
+            "duration": "Approx. 6 hours",
+            "note": ""
+          }
+        ],
+        "experiences": [
+          "Early breakfast, then drive to Kaziranga",
+          "River dolphin boat safari on the Brahmaputra en route",
+          "Continue on to Kaziranga and check in",
+          "Relax at the property or take a walk in the evening"
+        ],
+        "inclusions": [
+          "Breakfast",
+          "Stay",
+          "Transport",
+          "Boat safari",
+          "Forest entries and life vests",
+          "Onboard naturalist and folk musician"
+        ],
+        "exclusions": [
+          "Lunch",
+          "Dinner"
+        ]
+      },
+      {
+        "title": "Day in Kaziranga",
+        "drive": "Approx. 5 hours (safari + transfers)",
+        "legs": [],
+        "experiences": [
+          "Optional packed breakfast from the hotel",
+          "Early-morning jeep safari at 7 am",
+          "Late breakfast at the hotel",
+          "Afternoon jeep safari at 1 pm",
+          "Cultural show at Orchid Park at 6 pm"
+        ],
+        "inclusions": [
+          "Breakfast",
+          "Stay",
+          "Transport",
+          "Jeep safari with a naturalist",
+          "Cultural show entry tickets"
+        ],
+        "exclusions": [
+          "Lunch",
+          "Dinner"
+        ]
+      },
+      {
+        "title": "Day in Kaziranga",
+        "drive": "Approx. 1-2 hours",
+        "legs": [],
+        "experiences": [
+          "Optional packed breakfast from the hotel",
+          "Early-morning jeep safari at 7 am",
+          "Late breakfast at the hotel",
+          "Karbi village experience at 12 pm",
+          "Visit local handlooms and tea gardens",
+          "Traditional Karbi meal in an ethnic setting",
+          "Visit an ancient elephant-shaped rock temple and learn its significance",
+          "Cultural show at Orchid Park at 6 pm"
+        ],
+        "inclusions": [
+          "Breakfast",
+          "Stay",
+          "Transport",
+          "Forest entries",
+          "Jeep safari with a naturalist",
+          "Karbi village visit with a local guide",
+          "Visit to the local handlooms",
+          "Traditional lunch"
+        ],
+        "exclusions": [
+          "Dinner"
+        ]
+      },
+      {
+        "title": "Kaziranga → Guwahati Airport",
+        "drive": "Approx. 6-7 hours",
+        "legs": [
+          {
+            "from": "Kaziranga",
+            "to": "Guwahati Airport",
+            "mode": "drive",
+            "distance": "",
+            "duration": "Approx. 6-7 hours",
+            "note": ""
+          }
+        ],
+        "experiences": [
+          "Drive to Guwahati airport after breakfast",
+          "An evening flight is recommended given the drive time"
+        ],
+        "inclusions": [
+          "Breakfast",
+          "Transport"
+        ],
+        "exclusions": [
+          "Lunch",
+          "Dinner",
+          "Stay"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "arunachal-assam-itinerary",
+    "title": "Arunachal – Assam Itinerary",
+    "states": [
+      "Arunachal Pradesh",
+      "Assam"
+    ],
+    "route": "Guwahati – Shergaon – Dirang – Tawang – Kaziranga – Guwahati",
+    "nights": 8,
+    "season": "Autumn / Winter 2026-27",
+    "startPoint": "Guwahati Airport",
+    "endPoint": "Guwahati Airport",
+    "notes": "From the source sheet: Day 8 lunch is only included when the optional Karbi village experience is taken. Day 9 driving distance/time was not specified in the source.",
+    "itinerary": [
+      {
+        "title": "Guwahati → Shergaon",
+        "drive": "299 kms (approx. 9 hours)",
+        "legs": [
+          {
+            "from": "Guwahati",
+            "to": "Shergaon",
+            "mode": "drive",
+            "distance": "299 kms",
+            "duration": "approx. 9 hours",
+            "note": ""
+          }
+        ],
+        "experiences": [
+          "Arrive at Guwahati airport",
+          "Drive to Shergaon, with lunch on the way",
+          "Check in to the homestay; evening at leisure"
+        ],
+        "inclusions": [
+          "Stay",
+          "Transport",
+          "Certified driver on all days",
+          "Inner Line Permits"
+        ],
+        "exclusions": [
+          "Breakfast",
+          "Lunch"
+        ]
+      },
+      {
+        "title": "Shergaon → Dirang",
+        "drive": "192 kms (approx. 6 hours)",
+        "legs": [
+          {
+            "from": "Shergaon",
+            "to": "Dirang",
+            "mode": "drive",
+            "distance": "192 kms",
+            "duration": "approx. 6 hours",
+            "note": ""
+          }
+        ],
+        "experiences": [
+          "Drive to Dirang",
+          "Visit Sangti Valley / the highest village in Dirang",
+          "Visit Dirang Monastery in the evening",
+          "Check in to the homestay/hotel; evening at leisure"
+        ],
+        "inclusions": [
+          "Stay",
+          "Breakfast",
+          "Transport",
+          "Local guide"
+        ],
+        "exclusions": [
+          "Lunch",
+          "Dinner"
+        ]
+      },
+      {
+        "title": "Dirang → Chug Valley (return to Dirang)",
+        "drive": "Approx. 1-2 hours",
+        "legs": [
+          {
+            "from": "Dirang",
+            "to": "Chug Valley",
+            "mode": "drive",
+            "distance": "",
+            "duration": "",
+            "note": ""
+          },
+          {
+            "from": "Chug Valley",
+            "to": "Dirang",
+            "mode": "drive",
+            "distance": "",
+            "duration": "",
+            "note": ""
+          }
+        ],
+        "experiences": [
+          "Long, scenic drive to Chug Valley",
+          "Visit a Monpa Traditional Living Museum",
+          "Participate in a paper-making / flag-printing workshop",
+          "Local folk musician demonstration",
+          "Traditional Monpa cuisine at Damu's Heritage restaurant",
+          "Short guided forest walk (optional)",
+          "Drive back to the hotel at Dirang; evening at leisure"
+        ],
+        "inclusions": [
+          "Stay",
+          "Breakfast",
+          "Transport",
+          "Local guide",
+          "Traditional heritage lunch",
+          "Guided village walk in Chug Valley",
+          "Entries to activities and the living museum"
+        ],
+        "exclusions": [
+          "Dinner"
+        ]
+      },
+      {
+        "title": "Dirang → Tawang",
+        "drive": "Approx. 5 hours",
+        "legs": [
+          {
+            "from": "Dirang",
+            "to": "Tawang",
+            "mode": "drive",
+            "distance": "",
+            "duration": "Approx. 5 hours",
+            "note": "via Sela Pass (13,700 ft); break at Sela Lake"
+          }
+        ],
+        "experiences": [
+          "Drive to Tawang through Sela Pass (13,700 ft altitude)",
+          "Break at Sela Lake for views of the snow-covered lake or pass, depending on season",
+          "Visit Nuranang Falls on the way, if time permits",
+          "Check in to the Tawang hotel/homestay; evening at leisure"
+        ],
+        "inclusions": [
+          "Stay",
+          "Breakfast",
+          "Transport"
+        ],
+        "exclusions": [
+          "Lunch",
+          "Dinner"
+        ]
+      },
+      {
+        "title": "Tawang → Bum La Pass (day trip, return to Tawang)",
+        "drive": "Approx. 5 hours",
+        "legs": [
+          {
+            "from": "Tawang",
+            "to": "Bum La Pass",
+            "mode": "drive",
+            "distance": "",
+            "duration": "",
+            "note": ""
+          },
+          {
+            "from": "Bum La Pass",
+            "to": "Tawang",
+            "mode": "drive",
+            "distance": "",
+            "duration": "",
+            "note": ""
+          }
+        ],
+        "experiences": [
+          "Drive to Bum La Pass, a high-altitude mountain pass at 15,000 ft on the Indo-China border",
+          "Views of the Tibetan plateau and high-altitude lakes",
+          "Visit Sangetsar (Madhuri) Lake on the way",
+          "Drive back to Tawang; evening at leisure"
+        ],
+        "inclusions": [
+          "Stay",
+          "Breakfast",
+          "Transport",
+          "Arunachal-registered vehicle for Bum La Pass"
+        ],
+        "exclusions": [
+          "Lunch",
+          "Dinner"
+        ]
+      },
+      {
+        "title": "Tawang → Dirang",
+        "drive": "Approx. 5 hours",
+        "legs": [
+          {
+            "from": "Tawang",
+            "to": "Dirang",
+            "mode": "drive",
+            "distance": "",
+            "duration": "Approx. 5 hours",
+            "note": ""
+          }
+        ],
+        "experiences": [
+          "Long, scenic drive via Chug Valley",
+          "Visit a Monpa Traditional Living Museum",
+          "Participate in a paper-making / flag-printing workshop",
+          "Local folk musician demonstration",
+          "Traditional Monpa cuisine at Damu's Heritage restaurant",
+          "Short guided forest walk (optional)",
+          "Drive to the hotel at Dirang; evening at leisure"
+        ],
+        "inclusions": [
+          "Stay",
+          "Breakfast",
+          "Transport"
+        ],
+        "exclusions": [
+          "Lunch",
+          "Dinner"
+        ]
+      },
+      {
+        "title": "Dirang → Kaziranga",
+        "drive": "Approx. 6 hours",
+        "legs": [
+          {
+            "from": "Dirang",
+            "to": "Kaziranga",
+            "mode": "drive",
+            "distance": "",
+            "duration": "Approx. 6 hours",
+            "note": ""
+          }
+        ],
+        "experiences": [
+          "Drive to Kaziranga",
+          "River dolphin sunset boat safari on the Brahmaputra",
+          "Continue to Kaziranga and check in; evening at leisure"
+        ],
+        "inclusions": [
+          "Stay",
+          "Breakfast",
+          "Transport"
+        ],
+        "exclusions": [
+          "Lunch",
+          "Dinner"
+        ]
+      },
+      {
+        "title": "Kaziranga → Kaziranga",
+        "drive": "Approx. 1-2 hours",
+        "legs": [],
+        "experiences": [
+          "Optional packed breakfast from the hotel",
+          "Early-morning jeep safari at 7 am",
+          "Late breakfast at the hotel",
+          "Afternoon jeep safari at 1 pm, or a Karbi village experience",
+          "Cultural show at Orchid Park at 6 pm"
+        ],
+        "inclusions": [
+          "Stay",
+          "Breakfast",
+          "Transport",
+          "Forest entries",
+          "Jeep safari with a naturalist",
+          "Orchid Park cultural show tickets",
+          "Local guide and traditional lunch (as part of the Karbi experience)"
+        ],
+        "exclusions": [
+          "Lunch (included only when the Karbi experience is taken)",
+          "Dinner"
+        ]
+      },
+      {
+        "title": "Kaziranga → Guwahati",
+        "drive": "",
+        "legs": [
+          {
+            "from": "Kaziranga",
+            "to": "Guwahati",
+            "mode": "drive",
+            "distance": "",
+            "duration": "",
+            "note": ""
+          }
+        ],
+        "experiences": [
+          "Check out of the hotel after breakfast",
+          "Drive to Guwahati airport",
+          "Departure"
+        ],
+        "inclusions": [
+          "Breakfast",
+          "Transport"
+        ],
+        "exclusions": [
+          "Lunch",
+          "Dinner"
+        ]
+      }
+    ]
+  }
+]
